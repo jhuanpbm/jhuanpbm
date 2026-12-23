@@ -12,11 +12,11 @@ Criei o Pstory por iniciativa própria para acompanhar minha evolução em um jo
 
 ## [ConduzAPP](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · Trabalho de conclusão de curso
 
-Desenvolvi com dois colegas do UniFOA um aplicativo para encontrar instrutores de direção e agendar aulas práticas. Participei de todas as etapas, desde a definição dos requisitos até os testes. Para evitar reservas incompletas, o sistema verifica os dois horários antes de registrar um pedido de aulas consecutivas.
+Desenvolvi com dois colegas do UniFOA um aplicativo para encontrar instrutores de direção e agendar aulas práticas. Participei de todas as etapas, desde a definição dos requisitos até os testes. Propus a confirmação do início da aula por código. No encontro, o aluno informa os seis dígitos exibidos no aplicativo e o instrutor os valida.
 
 `React Native` `Expo` `TypeScript` `Node.js` `Firebase` `Firestore`
 
-[Telas e regras de agendamento](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · [Código do projeto](https://github.com/Samuellima1704/ConduzAPP)
+[Telas e confirmação por código](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · [Código do projeto](https://github.com/Samuellima1704/ConduzAPP)
 
 ## [Andaimes VR](https://andaimes-volta-redonda.pages.dev/)
 

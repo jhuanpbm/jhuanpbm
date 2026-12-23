@@ -6,6 +6,14 @@ Desenvolvi o ConduzAPP com dois colegas para facilitar o agendamento de aulas pr
 
 [Código do projeto no GitHub de @Samuellima1704](https://github.com/Samuellima1704/ConduzAPP) · [Voltar ao meu perfil](../README.md)
 
+## Como confirmamos o início da aula
+
+Propus usar um código para registrar o momento em que o aluno e o instrutor se encontram. A equipe implementou a ideia no aplicativo.
+
+O aluno recebe um código de seis dígitos para cada aula e o informa ao instrutor no encontro. Só o instrutor daquela aula pode validar o código. Se a aula está marcada para as 14h, por exemplo, ele pode confirmá-la das 14h às 14h10.
+
+[Implementação da confirmação](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/functions/start-code.js#L83-L127) · [Testes das permissões e do prazo de confirmação](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/tests/features.test.cjs#L245-L337)
+
 ## Como o aluno marca uma aula
 
 O aluno busca um instrutor pelo nome ou pela região, compara os preços e escolhe um horário. O instrutor recebe o pedido e precisa aceitá-lo antes que o aplicativo libere o pagamento simulado.
@@ -24,7 +32,7 @@ Cada aula dura 50 minutos, com 10 minutos de intervalo. Para começar às 14h, o
 - Ao receber o pedido, o [servidor confere os dois horários](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/functions/domain.js#L606-L645) e verifica se o aluno já tem outra aula no período.
 - Se outra pessoa reservar o horário das 15h enquanto o aluno decide, o pedido inteiro é recusado. Um [teste automatizado](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/tests/features.test.cjs#L518-L559) confere se o pedido recusado deixou a agenda intacta.
 
-## Uma melhoria que propus
+## Proposta de melhoria na busca por data
 
 Ao avaliar o agendamento, percebi que um aluno que só pode fazer aulas no sábado precisa abrir a agenda de cada instrutor para descobrir quem tem vaga. Propus incluir a data na busca inicial para mostrar apenas os instrutores disponíveis naquele dia. No código disponível no GitHub, a escolha da data ainda ocorre depois da seleção do instrutor.
 
