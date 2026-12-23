@@ -4,7 +4,7 @@
 
 Desenvolvi o ConduzAPP com dois colegas para facilitar o agendamento de aulas práticas de direção. Participei da definição dos requisitos, do desenho das telas, da implementação e dos testes.
 
-[Código do projeto no GitHub de @Samuellima1704](https://github.com/Samuellima1704/ConduzAPP) · [Voltar ao meu perfil](../README.md)
+[Confirmação por código](#como-confirmamos-o-início-da-aula) · [Telas do aplicativo](#como-o-aluno-marca-uma-aula) · [Tecnologias](#tecnologias)
 
 ## Como confirmamos o início da aula
 
@@ -39,3 +39,5 @@ Ao avaliar o agendamento, percebi que um aluno que só pode fazer aulas no sába
 ## Tecnologias
 
 Usamos **React Native, Expo e TypeScript** no aplicativo. O **Firebase Authentication** gerencia o acesso dos usuários. As [Cloud Functions em Node.js](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/functions/index.js) processam as reservas, e o aplicativo acompanha as [atualizações do Cloud Firestore](https://github.com/Samuellima1704/ConduzAPP/blob/e62c26e61644be12dd0a9fd4564ef8303462b2f1/src/services/session.tsx#L231-L244) para manter as agendas em dia.
+
+[Voltar ao meu perfil](../README.md) · [Repositório original da equipe](https://github.com/Samuellima1704/ConduzAPP)

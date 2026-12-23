@@ -16,7 +16,7 @@ Desenvolvi com dois colegas do UniFOA um aplicativo para encontrar instrutores d
 
 `React Native` `Expo` `TypeScript` `Node.js` `Firebase` `Firestore`
 
-[Telas e confirmação por código](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · [Código do projeto](https://github.com/Samuellima1704/ConduzAPP)
+[Telas e confirmação por código](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
 
 ## [Andaimes VR](https://andaimes-volta-redonda.pages.dev/)
 
