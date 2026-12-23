@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sistema-pstory-v1';
+const CACHE_NAME = 'partilha-v1';
 const APP_SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg'];
 
 self.addEventListener('install', (event) => {

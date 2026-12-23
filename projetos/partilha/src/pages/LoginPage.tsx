@@ -37,8 +37,8 @@ export function LoginPage() {
   return (
     <main className="login-screen">
       <form className="login-card" onSubmit={submit}>
-        <img src="/icon.svg" alt="Sistema Pstory" width="72" height="72" />
-        <h1>Sistema Pstory</h1>
+        <img src="/icon.svg" alt="Partilha" width="72" height="72" />
+        <h1>Partilha</h1>
         <div className="segmented" role="tablist" aria-label="Modo de acesso">
           <button type="button" className={mode === 'login' ? 'active' : ''} onClick={() => setMode('login')}>Entrar</button>
           <button type="button" className={mode === 'signup' ? 'active' : ''} onClick={() => setMode('signup')}>Criar conta</button>

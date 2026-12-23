@@ -165,7 +165,7 @@ declare
   v_user_id uuid := auth.uid();
 begin
   if v_user_id is null or not public.is_team_member() then
-    raise exception 'Usuário não autorizado para acessar o Sistema Pstory.' using errcode = '42501';
+    raise exception 'Usuário não autorizado para acessar o Partilha.' using errcode = '42501';
   end if;
   return v_user_id;
 end;

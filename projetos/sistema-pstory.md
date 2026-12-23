@@ -1,12 +1,12 @@
-# Sistema Pstory
+# Partilha
 
-Criei este projeto pessoal para acompanhar minha evolução dentro de um jogo. Queria saber quais itens ainda estavam disponíveis, quanto cabia a cada jogador depois de uma negociação e como os resultados variavam de uma semana para outra.
+Criei o Partilha por iniciativa própria para acompanhar minha evolução em um jogo com outros três jogadores. O projeto é independente e não tem vínculo com a empresa responsável pelo jogo. Queria saber quais itens ainda estavam disponíveis, quanto cabia a cada jogador depois de uma negociação e como os resultados variavam de uma semana para outra.
 
 Desenvolvi uma aplicação web que reúne essas informações e permite consultar o histórico de compras e vendas do grupo. A versão pública usa nomes fictícios e pode ser testada sem acesso ao banco do grupo.
 
-[Ver código](pstory/) · [Consultar os testes](pstory/src/lib/finance.test.ts) · [Ver relatório semanal](pstory/README.md#relatório-semanal)
+[Ver código](partilha/) · [Consultar os testes](partilha/src/lib/finance.test.ts) · [Ver relatório semanal](partilha/README.md#relatório-semanal)
 
-![Painel do Pstory com dados de demonstração](pstory/docs/painel.png)
+![Painel do Partilha com dados de demonstração](partilha/docs/painel.png)
 
 ## Exemplo de uma venda dentro do jogo
 

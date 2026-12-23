@@ -1,4 +1,4 @@
-# Guia técnico do Sistema Pstory
+# Guia técnico do Partilha
 
 [Visão geral e imagens](README.md) · [Configurar o banco](#criar-o-projeto-no-supabase) · [Executar localmente](#rodar-localmente) · [Testar as regras](#testes) · [Publicar](#publicar-no-cloudflare-pages)
 
@@ -74,7 +74,7 @@ Cada integrante só pode ficar vinculado a uma conta ativa.
 
 ## Rodar localmente
 
-Em `projetos/pstory`, copie [.env.example](.env.example) para `.env` e preencha `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY` com os valores públicos do projeto. Instale as dependências e inicie o Vite.
+Em `projetos/partilha`, copie [.env.example](.env.example) para `.env` e preencha `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY` com os valores públicos do projeto. Instale as dependências e inicie o Vite.
 
 ```sh
 npm ci
@@ -107,7 +107,7 @@ Os dois últimos cenários usam simulações locais. Para validar o bloqueio de 
 
 ## Publicar no Cloudflare Pages
 
-1. Ao publicar a partir deste repositório, use `projetos/pstory` como pasta raiz do projeto.
+1. Ao publicar a partir deste repositório, use `projetos/partilha` como pasta raiz do projeto.
 2. No Cloudflare Pages, crie um projeto conectado ao repositório.
 3. Selecione Vite como framework.
 4. Use o comando de build `npm run build`.

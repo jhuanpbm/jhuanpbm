@@ -20,10 +20,10 @@ export function SettingsPage({ data }: PageProps) {
         </section>
         <section className="panel form-stack">
           <h2><Download size={20} /> Backup CSV</h2>
-          <button className="primary-button" onClick={() => downloadCsv('produtos-pstory.csv', data.products)}>Exportar produtos</button>
-          <button className="primary-button" onClick={() => downloadCsv('transacoes-pstory.csv', data.transactions)}>Exportar transações</button>
-          <button className="primary-button" onClick={() => downloadCsv('itens-pstory.csv', data.transactionItems)}>Exportar itens</button>
-          <button className="primary-button" onClick={() => downloadCsv('livro-financeiro-pstory.csv', data.ledgerEntries)}>Exportar livro financeiro</button>
+          <button className="primary-button" onClick={() => downloadCsv('produtos-partilha.csv', data.products)}>Exportar produtos</button>
+          <button className="primary-button" onClick={() => downloadCsv('transacoes-partilha.csv', data.transactions)}>Exportar transações</button>
+          <button className="primary-button" onClick={() => downloadCsv('itens-partilha.csv', data.transactionItems)}>Exportar itens</button>
+          <button className="primary-button" onClick={() => downloadCsv('livro-financeiro-partilha.csv', data.ledgerEntries)}>Exportar livro financeiro</button>
         </section>
       </div>
     </section>

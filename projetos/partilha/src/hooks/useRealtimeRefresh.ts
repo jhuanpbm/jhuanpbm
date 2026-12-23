@@ -6,7 +6,7 @@ const TABLES = ['products', 'transactions', 'transaction_items', 'stock_movement
 export function useRealtimeRefresh(enabled: boolean, onChange: () => void) {
   useEffect(() => {
     if (!enabled || !isSupabaseConfigured) return;
-    const channel = supabase.channel('sistema-pstory-realtime');
+    const channel = supabase.channel('partilha-realtime');
     TABLES.forEach((table) => {
       channel.on('postgres_changes', { event: '*', schema: 'public', table }, () => onChange());
     });

@@ -101,7 +101,7 @@ export function ReportsPage({ data }: PageProps) {
   }, [data, range.end, range.start]);
 
   const exportReport = () => {
-    downloadCsv('relatorio-pstory-' + range.start + '-' + range.end + '.csv', [
+    downloadCsv('relatorio-partilha-' + range.start + '-' + range.end + '.csv', [
       { indicador: 'Total vendido', valor: report.totalSold },
       { indicador: 'Total comprado', valor: report.totalPurchased },
       { indicador: 'Resultado financeiro', valor: report.financialResult },

@@ -97,7 +97,7 @@ function LoadingScreen({ text }: { text: string }) {
 function MissingEnvScreen() {
   return (
     <div className="center-screen config-missing">
-      <img src="/icon.svg" alt="Sistema Pstory" width="72" height="72" />
+      <img src="/icon.svg" alt="Partilha" width="72" height="72" />
       <h1>Configuração necessária</h1>
       <p>Preencha o arquivo .env com VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY, depois execute o projeto novamente.</p>
     </div>
@@ -119,7 +119,7 @@ export default function App() {
       setData(await fetchAppData());
     } catch (error) {
       toast.error(error instanceof Error ? error.message : 'Não foi possível carregar os dados.');
-      console.error('Erro ao carregar dados do Sistema Pstory:', error);
+      console.error('Erro ao carregar dados do Partilha:', error);
     } finally {
       setLoadingData(false);
     }
@@ -137,7 +137,7 @@ export default function App() {
   if (!profile) {
     return (
       <div className="center-screen config-missing">
-        <img src="/icon.svg" alt="Sistema Pstory" width="72" height="72" />
+        <img src="/icon.svg" alt="Partilha" width="72" height="72" />
         <h1>Conta sem vínculo</h1>
         <p>Este e-mail precisa estar vinculado a Luna, Atlas, Orion ou Vega na tabela profiles.</p>
         <button className="primary-button" onClick={() => void signOut()}>Sair</button>

@@ -14,7 +14,7 @@ import {
 
 const saleItem = { productId: 'produto-1', quantity: 1, unitPrice: '400.0000', unitCost: '100.0000' };
 
-describe('regras financeiras do Sistema Pstory', () => {
+describe('regras financeiras do Partilha', () => {
   it('uma venda de R$ 400,00 adiciona R$ 100,00 para cada integrante', () => {
     const result = applySaleRule(zeroBalances(), '400.0000', 'Luna');
     expect(result.balances).toEqual({ Luna: '100.0000', Atlas: '100.0000', Orion: '100.0000', Vega: '100.0000' });

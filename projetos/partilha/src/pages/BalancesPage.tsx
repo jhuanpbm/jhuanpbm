@@ -11,10 +11,10 @@ import { memberName, profileName } from './pageTypes';
 function settlementFlow(settlement: Settlement, targetName: string) {
   const previous = Number(settlement.previous_balance);
   if (previous > 0) {
-    return { payer: 'Equipe Pstory', receiver: targetName, label: 'Pago ao integrante' };
+    return { payer: 'Equipe', receiver: targetName, label: 'Pago ao integrante' };
   }
   if (previous < 0) {
-    return { payer: targetName, receiver: 'Equipe Pstory', label: 'Reposto pelo integrante' };
+    return { payer: targetName, receiver: 'Equipe', label: 'Reposto pelo integrante' };
   }
   return { payer: 'Sem valor em aberto', receiver: targetName, label: 'Registro sem valor' };
 }

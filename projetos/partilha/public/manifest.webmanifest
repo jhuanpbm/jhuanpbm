@@ -1,7 +1,7 @@
 {
-  "name": "Sistema Pstory",
-  "short_name": "Pstory",
-  "description": "Controle financeiro, vendas, compras e estoque da equipe Pstory.",
+  "name": "Partilha",
+  "short_name": "Partilha",
+  "description": "Controle financeiro, vendas, compras e estoque do grupo.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f6f8f6",

@@ -24,7 +24,7 @@ export function Layout({ page, setPage, online, children }: { page: PageKey; set
         <div className="brand">
           <div className="brand-mark">P</div>
           <div>
-            <strong>Sistema Pstory</strong>
+            <strong>Partilha</strong>
             <span>{profile?.member_name ?? 'Equipe'}</span>
           </div>
         </div>
