@@ -1,0 +1,6 @@
+{
+  "name": "testes-catalogo-andaimes-vr",
+  "private": true,
+  "scripts": { "test": "node --test andaimes.test.cjs" },
+  "devDependencies": { "playwright": "1.62.1" }
+}
