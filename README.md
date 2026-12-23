@@ -10,13 +10,13 @@ Criei o Pstory por iniciativa própria para acompanhar minha evolução em um jo
 
 [Como funcionam as movimentações e os testes](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
 
-## [Conduz APP](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
+## [ConduzAPP](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · Trabalho de conclusão de curso
 
-No meu TCC, desenvolvi com dois colegas um aplicativo para encontrar instrutores de direção e agendar aulas práticas. Avaliei o caminho entre a escolha do instrutor e a confirmação da aula e propus uma busca por data para quem tem pouca flexibilidade de horário.
+Desenvolvi com dois colegas do UniFOA um aplicativo para encontrar instrutores de direção e agendar aulas práticas. Participei de todas as etapas, desde a definição dos requisitos até os testes. Para evitar reservas incompletas, o sistema verifica os dois horários antes de registrar um pedido de aulas consecutivas.
 
-`React Native` `Node.js` `API REST` `PostgreSQL`
+`React Native` `Expo` `TypeScript` `Node.js` `Firebase` `Firestore`
 
-[Do catálogo ao agendamento](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
+[Telas e regras de agendamento](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · [Código do projeto](https://github.com/Samuellima1704/ConduzAPP)
 
 ## [Andaimes VR](https://andaimes-volta-redonda.pages.dev/)
 
