@@ -1,29 +1,27 @@
 # Jhuan Pablo
 
-Concluí o curso de Sistemas de Informação no UniFOA, em Volta Redonda (RJ). Trabalho com desenvolvimento web e análise de usabilidade. Gosto de acompanhar um projeto desde a primeira conversa com o cliente até os testes da interface.
+Concluí Sistemas de Informação no UniFOA, em Volta Redonda (RJ). Desenvolvo aplicações web e trabalho com bancos de dados e testes automatizados. Aqui reúno três projetos e as principais decisões que tomei em cada um.
 
-## Projetos
+## [Sistema Pstory](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
 
-### [Andaimes VR](https://andaimes-volta-redonda.pages.dev/) · Catálogo e orçamentos
+Desenvolvi um sistema para acompanhar compras, vendas, estoque e saldos em um só lugar. Ao registrar uma venda, a equipe já consegue conferir a saída dos produtos e o valor que cabe a cada integrante. Os relatórios permitem analisar o resultado por período e exportar os dados em CSV.
 
-Desenvolvi e publiquei o site de uma empresa de locação de equipamentos. O cliente pode filtrar 15 itens por categoria e preparar uma cotação pelo WhatsApp. O catálogo e o formulário usam a mesma lista de produtos, o que evita atualizar o mesmo item em dois lugares.
+`React` `TypeScript` `PostgreSQL` `Supabase` `Vitest`
 
-`HTML` `CSS` `JavaScript` `Cloudflare Pages` `Playwright`
+[Como funcionam as movimentações e os testes](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
 
-[Ver o catálogo](https://andaimes-volta-redonda.pages.dev/#catalogo) · [Decisões técnicas](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/andaimes-vr.md) · [Testes automatizados](https://github.com/jhuanpbm/jhuanpbm/tree/main/testes)
+## [Conduz APP](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
 
-### Conduz APP · Agendamento de aulas de direção
-
-Desenvolvi com dois colegas um aplicativo que conecta alunos e instrutores de direção. Ao avaliar as telas de agendamento, percebi que um aluno com apenas um dia livre precisava consultar várias agendas. Propus filtrar os instrutores pela data disponível antes de abrir os perfis.
+No meu TCC, desenvolvi com dois colegas um aplicativo para encontrar instrutores de direção e agendar aulas práticas. Avaliei o caminho entre a escolha do instrutor e a confirmação da aula e propus uma busca por data para quem tem pouca flexibilidade de horário.
 
 `React Native` `Node.js` `API REST` `PostgreSQL`
 
-[Análise de usabilidade e proposta de melhoria](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
+[Do catálogo ao agendamento](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
 
-### [Cordel Moderno](https://jhuanpbm.github.io/projeto-cordel/) · Leitura na web
+## [Andaimes VR](https://andaimes-volta-redonda.pages.dev/)
 
-Em 2022, criei uma página para o poema de Milton Duarte. A tipografia acompanha a largura da tela e as estrofes se alternam entre fundos claros e fotografias.
+Desenvolvi e publiquei o site de uma empresa de locação de equipamentos. O cliente escolhe entre 15 itens e abre o WhatsApp com o pedido de orçamento preenchido. Os cartões e o formulário usam uma única lista de produtos, o que simplifica a atualização do catálogo.
 
-`HTML` `CSS`
+`HTML` `CSS` `JavaScript` `Cloudflare Pages` `Playwright`
 
-[Ler o cordel](https://jhuanpbm.github.io/projeto-cordel/) · [Ver o código](https://github.com/jhuanpbm/projeto-cordel)
+[Abrir o site](https://andaimes-volta-redonda.pages.dev/) · [Decisões técnicas](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/andaimes-vr.md) · [Testes automatizados](https://github.com/jhuanpbm/jhuanpbm/tree/main/testes)

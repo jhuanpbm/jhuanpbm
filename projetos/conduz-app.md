@@ -1,35 +1,27 @@
 # Conduz APP
 
-Projeto de conclusão de curso em Sistemas de Informação no UniFOA, desenvolvido por uma equipe de três alunos em 2026. O aplicativo conecta alunos a instrutores de direção e permite solicitar aulas práticas.
+Trabalho de conclusão de curso de Sistemas de Informação do UniFOA, desenvolvido em 2026 por uma equipe de três alunos. O aplicativo conecta alunos e instrutores de direção para o agendamento de aulas práticas.
 
-## O que analisei
+## Da busca ao pedido de aula
 
-Avaliei as telas de login, catálogo de instrutores e agendamento com as heurísticas de Nielsen e os critérios ergonômicos de Bastien e Scapin. Na busca, examinei como um aluno que só pode fazer aula no sábado encontraria um instrutor livre naquele dia.
+Avaliei as telas de login, catálogo e agendamento. No catálogo, o aluno consegue comparar preço e distância sem abrir cada perfil. Para descobrir quem atende em um sábado específico, porém, ele precisa consultar a agenda de cada profissional.
 
-| Etapa | O que observei | Efeito para o aluno |
-| --- | --- | --- |
-| Comparar instrutores | Preço e distância aparecem nos cartões. | É possível comparar as opções na mesma tela. |
-| Escolher o dia | A disponibilidade fica na agenda de cada profissional. | O aluno precisa abrir várias agendas até encontrar um horário. |
-| Solicitar a aula | A tela confirma o envio do pedido enquanto o instrutor ainda precisa aceitá-lo. | A marca verde pode dar a impressão de que a aula já está confirmada. |
+Propus incluir a data na busca inicial. Assim, quem só pode fazer aula no sábado veria primeiro os instrutores com vagas naquele dia. A equipe registrou a ideia como melhoria futura.
 
-## Melhoria proposta para a busca
+Também identifiquei uma dúvida na última etapa. A marca verde na tela de solicitação pode dar a impressão de que a aula está confirmada, embora o instrutor ainda precise aceitar o pedido.
 
-Propus um filtro por data no catálogo. O aluno escolheria o dia antes de abrir os perfis e veria os instrutores com pelo menos um horário livre. A proposta ficou registrada como evolução futura do aplicativo.
+## Como eu avaliaria a busca por data
 
-### Como eu validaria a proposta
+| Situação | Resultado esperado |
+| --- | --- |
+| Dois instrutores, só um com horário livre no sábado | A busca retorna apenas o instrutor disponível. |
+| Nenhum horário livre | A tela avisa o aluno e oferece a escolha de outro dia. |
+| O aluno limpa o filtro | A lista completa volta a aparecer. |
 
-- Com dois instrutores e apenas um deles disponível no sábado, o filtro deve exibir somente o profissional disponível.
-- Se não houver horários, a tela deve informar isso e permitir escolher outro dia.
-- Ao limpar o filtro, o catálogo deve voltar a exibir os demais instrutores.
+Para comparar as versões, eu mediria o tempo até encontrar uma aula e quantas agendas o aluno precisa abrir.
 
-Para comparar as duas versões, eu mediria quantas agendas o aluno precisa abrir e quanto tempo leva até encontrar um horário compatível.
+## Tecnologias da equipe
 
-## Tecnologias usadas pela equipe
-
-| Componente | Tecnologia | Função |
-| --- | --- | --- |
-| Aplicativo móvel | React Native | Interface de busca e agendamento para Android e iOS |
-| API REST | Node.js | Processamento de solicitações e regras de agendamento |
-| Banco de dados | PostgreSQL | Armazenamento dos registros de agendamento |
+O aplicativo móvel usa React Native. Uma API REST em Node.js processa os pedidos de aula e as regras de agendamento. O PostgreSQL armazena os registros de reserva.
 
 [Voltar ao perfil](../README.md)
