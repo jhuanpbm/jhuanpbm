@@ -1,6 +1,6 @@
 # Jhuan Pablo
 
-Concluí a graduação em Sistemas de Informação no UniFOA, em Volta Redonda (RJ). Desenvolvo aplicações web e trabalho com bancos de dados relacionais e testes automatizados.
+Sou desenvolvedor de software em Volta Redonda (RJ). Trabalhei por um ano com automação em Python, integrando os agendamentos de uma autoescola ao Excel e ao Google Sheets. Também desenvolvo aplicações web e móveis com React, React Native e TypeScript. Concluí o curso de Sistemas de Informação no UniFOA.
 
 ## [Sistema Pstory](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md) · Projeto pessoal
 
@@ -8,7 +8,15 @@ Criei o Pstory por iniciativa própria para acompanhar minha evolução em um jo
 
 `React` `TypeScript` `PostgreSQL` `Supabase` `Vitest`
 
-[Como funcionam as movimentações e os testes](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
+[Código e telas do Pstory](https://github.com/jhuanpbm/jhuanpbm/tree/main/projetos/pstory) · [Como funcionam as movimentações e os testes](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
+
+## [Conferência de horários em Python](https://github.com/jhuanpbm/jhuanpbm/tree/main/projetos/agenda-python) · Demonstração
+
+Na rotina de uma autoescola, dois agendamentos podem ocupar parte do mesmo horário. Este exemplo lê um CSV, identifica conflitos por aluno e por instrutor e gera uma planilha do Excel com as linhas que precisam de revisão. Todos os dados são fictícios.
+
+`Python` `openpyxl` `Excel` `unittest`
+
+[Código e exemplo de uso](https://github.com/jhuanpbm/jhuanpbm/tree/main/projetos/agenda-python) · [Testes](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/agenda-python/test_agenda.py)
 
 ## [ConduzAPP](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md) · Trabalho de conclusão de curso
 
@@ -25,3 +33,4 @@ Desenvolvi e publiquei o site de uma empresa de locação de equipamentos. O cli
 `HTML` `CSS` `JavaScript` `Cloudflare Pages` `Playwright`
 
 [Abrir o site](https://andaimes-volta-redonda.pages.dev/) · [Decisões técnicas](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/andaimes-vr.md) · [Testes automatizados](https://github.com/jhuanpbm/jhuanpbm/tree/main/testes)
+

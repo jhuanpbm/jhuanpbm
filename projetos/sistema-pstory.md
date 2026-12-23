@@ -2,7 +2,11 @@
 
 Criei este projeto pessoal para acompanhar minha evolução dentro de um jogo. Queria saber quais itens ainda estavam disponíveis, quanto cabia a cada jogador depois de uma negociação e como os resultados variavam de uma semana para outra.
 
-Desenvolvi uma aplicação web que reúne essas informações e permite consultar o histórico de compras e vendas do grupo. O código-fonte é privado.
+Desenvolvi uma aplicação web que reúne essas informações e permite consultar o histórico de compras e vendas do grupo. A versão pública usa nomes fictícios e pode ser testada sem acesso ao banco do grupo.
+
+[Ver código](pstory/) · [Consultar os testes](pstory/src/lib/finance.test.ts) · [Ver relatório semanal](pstory/README.md#relatório-semanal)
+
+![Painel do Pstory com dados de demonstração](pstory/docs/painel.png)
 
 ## Exemplo de uma venda dentro do jogo
 
@@ -29,3 +33,4 @@ A suíte em Vitest inclui 11 testes automatizados. Os cenários verificam, por e
 Os testes de disputa pela última unidade e de entrega de notificações usam simulações em memória. A validação desses dois fluxos no ambiente real exige sessões independentes conectadas ao banco.
 
 [Voltar ao perfil](../README.md)
+
