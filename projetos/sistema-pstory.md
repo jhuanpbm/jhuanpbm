@@ -1,30 +1,30 @@
 # Sistema Pstory
 
-Aplicação web para controle de estoque e divisão de valores entre integrantes de uma equipe. O código-fonte é privado. Os números abaixo são fictícios.
+Criei este projeto pessoal para acompanhar minha evolução dentro de um jogo. Queria saber quais itens ainda estavam disponíveis, quanto cabia a cada jogador depois de uma negociação e como os resultados variavam de uma semana para outra.
 
-## O que acontece quando uma venda é estornada?
+Desenvolvi uma aplicação web que reúne essas informações e permite consultar o histórico de compras e vendas do grupo. O código-fonte é privado.
 
-Uma venda afeta o estoque e o saldo da equipe. Se ela for cancelada, o sistema precisa devolver as unidades ao estoque, reverter o valor distribuído e manter o histórico para consulta.
+## Exemplo de uma venda dentro do jogo
 
-Neste exemplo, uma equipe de quatro pessoas registra uma venda de duas unidades a R$ 60 cada.
+Considere um grupo de quatro jogadores com dez itens em estoque. Dois itens são vendidos por 60 moedas cada. O sistema dá baixa nos itens e divide as 120 moedas entre os quatro jogadores. Se a venda for cancelada, o estorno precisa devolver os itens e reverter os saldos sem apagar o histórico.
 
-| Etapa | Unidades em estoque | Saldo de cada integrante |
+| Exemplo fictício | Itens no estoque | Saldo de cada jogador |
 | --- | ---: | ---: |
-| Antes da venda | 10 | R$ 0,00 |
-| Venda de duas unidades | 8 | R$ 30,00 |
-| Estorno da venda | 10 | R$ 0,00 |
+| Antes da venda | 10 | 0 moedas |
+| Após a venda | 8 | 30 moedas |
+| Após o estorno | 10 | 0 moedas |
 
-Uma reposição de estoque sem custo tem outro comportamento. Ela aumenta a quantidade disponível e mantém os saldos.
+Obter um item no jogo sem gastar moedas também é uma situação prevista. Nesse caso, apenas a quantidade em estoque aumenta.
 
-## Como organizei a aplicação
+## Implementação
 
-- **Operação diária.** Na interface em React e TypeScript, a equipe registra compras e vendas, confere produtos com estoque baixo e consulta as movimentações recentes.
-- **Dados.** O PostgreSQL registra as transações e seus efeitos no estoque e nos saldos. As funções do banco conferem a quantidade disponível antes de concluir uma venda. A autenticação e as atualizações em tempo real usam o Supabase.
-- **Relatórios.** É possível comparar compras, vendas e resultados por período, consultar os produtos mais vendidos e exportar dados em CSV.
+- **Interface.** Com React e TypeScript, criei as telas de registro de movimentações, consulta de saldos e acompanhamento dos itens com estoque baixo.
+- **Banco de dados.** O PostgreSQL registra as transações e verifica a quantidade disponível antes de concluir uma venda. O Supabase fornece autenticação e atualizações em tempo real.
+- **Relatórios.** Os gráficos mostram compras, vendas e resultados por período. Também é possível consultar os itens mais vendidos e exportar os dados em CSV.
 
-## Como verifiquei as regras
+## Testes
 
-A suíte tem 11 testes automatizados em Vitest. Entre os cenários estão a tentativa de vender mais unidades do que o estoque disponível, a divisão dos valores, o estorno de uma venda e a preservação do histórico depois de um pagamento.
+A suíte em Vitest inclui 11 testes automatizados. Os cenários verificam, por exemplo, se o sistema impede vendas acima da quantidade disponível e se o estorno recompõe o estoque e o saldo de cada jogador.
 
 Os testes de disputa pela última unidade e de entrega de notificações usam simulações em memória. A validação desses dois fluxos no ambiente real exige sessões independentes conectadas ao banco.
 

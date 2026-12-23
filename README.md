@@ -1,10 +1,10 @@
 # Jhuan Pablo
 
-Concluí Sistemas de Informação no UniFOA, em Volta Redonda (RJ). Desenvolvo aplicações web e trabalho com bancos de dados e testes automatizados. Aqui reúno três projetos e as principais decisões que tomei em cada um.
+Concluí a graduação em Sistemas de Informação no UniFOA, em Volta Redonda (RJ). Desenvolvo aplicações web e trabalho com bancos de dados relacionais e testes automatizados.
 
-## [Sistema Pstory](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md)
+## [Sistema Pstory](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/sistema-pstory.md) · Projeto pessoal
 
-Desenvolvi um sistema para acompanhar compras, vendas, estoque e saldos em um só lugar. Ao registrar uma venda, a equipe já consegue conferir a saída dos produtos e o valor que cabe a cada integrante. Os relatórios permitem analisar o resultado por período e exportar os dados em CSV.
+Criei o Pstory por iniciativa própria para acompanhar minha evolução em um jogo. A cada compra ou venda de itens, o sistema atualiza o estoque e calcula a parte de cada jogador. Posso comparar os resultados por período em gráficos e exportar os dados em CSV.
 
 `React` `TypeScript` `PostgreSQL` `Supabase` `Vitest`
 
